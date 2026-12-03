@@ -109,17 +109,17 @@ questionData[16] = {
 
 questionData[17] = {
     question: "18. 유병자 보험의 경우 알릴 의무 해당 사항이 있을 경우 할증으로 인수 가능하다. (O / X)",
-    answer: "O"
+    answer: "X"
 };
 
 questionData[18] = {
     question: "19. 유병자 보험의 경우 알릴 의무 해당 사항이 있을 경우 부담보로 인수 가능하다. (O / X)",
-    answer: "O"
+    answer: "X"
 };
 
 questionData[19] = {
     question: "20. 표준체 알릴의무 해당 사항이 있을 경우에는 유병자로 가입하는 것이 유리하다. (O / X)",
-    answer: "X"
+    answer: "O"
 };
 
 questionData[20] = {
@@ -164,7 +164,7 @@ questionData[27] = {
 
 questionData[28] = {
     question: "29. 현재 판매되는 어린이 보험은 유사암 진단 시 납입이 면제되지 않는다. (O / X)",
-    answer: "X"
+    answer: "O"
 };
 
 questionData[29] = {
@@ -299,7 +299,7 @@ questionData[54] = {
 
 questionData[55] = {
     question: "56. 수술에서 보장하지 않는 사항 즉, 수술에서 제외되는 대표적 면책사항 7가지는?",
-    answer: "흡인/천자 / 신경차단 / 미용성형 목적의 수술 / 피임 목적의 수술 / 검사 및 진단을 위한 생검 / 기타 수술의 정의에 해당하지 않는 시술"
+    answer: "흡인 / 천자 / 신경차단 / 미용성형 목적의 수술 / 피임 목적의 수술 / 검사 및 진단을 위한 생검 / 기타 수술의 정의에 해당하지 않는 시술"
 };
 
 questionData[56] = {
@@ -309,7 +309,7 @@ questionData[56] = {
 
 questionData[57] = {
     question: "58. 다음 중 확대심장질환 진단비 구성 요소가 아닌 것은?\n가. 기타 부정맥(I49)\n나. 심부전(I50)\n다. 협심증(I20)\n라. 발작성 빈맥(I47)\n마. 심근병증(I42,43)",
-    answer: "제공된 자료에 정답이 별도로 기재되어 있지 않음"
+    answer: "다. 협심증(I20)"
 };
 
 questionData[58] = {
@@ -404,7 +404,7 @@ questionData[75] = {
 
 questionData[76] = {
     question: "77. 일상생활배상책임 담보의 경우 중복 가입이 가능하다. (O / X)",
-    answer: "O"
+    answer: "X"
 };
 
 questionData[77] = {
