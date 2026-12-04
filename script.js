@@ -39,7 +39,7 @@ questionData[2] = {
 
 questionData[3] = {
     question: "4. CDR 척도에서 각 등급별 후유장해율은 어떻게 될까요?",
-    answer: "CDR 2: 40%\nCDR 3 이상: 60%"
+    answer: "CDR 2 : 40%\nCDR 3 : 60%\nCDR 4 : 80%\nCDR 5 : 100%"
 };
 
 questionData[4] = {
