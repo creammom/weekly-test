@@ -356,3 +356,7 @@ body {
     }
 
 }
+
+.q_numbox .num.answered {
+    background-color: #E8D2A1;
+}
