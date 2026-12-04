@@ -106,6 +106,11 @@ body {
 
 /* 선택된 번호 */
 .top > .q_numbox > .num.active {
+    background-color: #9c6e1e;
+}
+
+/* 입력된 번호 */
+.q_numbox .num.answered {
     background-color: #dbb84d;
 }
 
@@ -355,8 +360,4 @@ body {
         gap: 4px;
     }
 
-}
-
-.q_numbox .num.answered {
-    background-color: #E8D2A1;
 }
