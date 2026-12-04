@@ -130,6 +130,10 @@ body {
     word-break: keep-all;
 }
 
+#questionText {
+    white-space: pre-line;
+}
+
 
 /* ===================================
    5. 하단 영역
