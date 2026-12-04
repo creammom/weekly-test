@@ -309,7 +309,7 @@ questionData[56] = {
 
 questionData[57] = {
     question: "58. 다음 중 확대심장질환 진단비 구성 요소가 아닌 것은?\n가. 기타 부정맥(I49)\n나. 심부전(I50)\n다. 협심증(I20)\n라. 발작성 빈맥(I47)\n마. 심근병증(I42,43)",
-    answer: "다. 협심증(I20), 마. 심근병증(I42,43) "
+    answer: "다. 협심증(I20)"
 };
 
 questionData[58] = {
@@ -420,10 +420,14 @@ questionData[77] = {
 
 let currentNumber = 1;
 
+// 문제별 사용자 답변 저장 공간
+const userAnswers = {};
+const userAnswerInput = document.querySelector(".useranswer");
 
 // ===================================
 // 3. 문제 변경 공통 함수
 // ===================================
+
 
 function changeQuestion(number) {
 
@@ -431,6 +435,9 @@ function changeQuestion(number) {
     if (number < 1 || number > questionData.length) {
         return;
     }
+
+    // 현재 문제의 입력 내용 저장
+    userAnswers[currentNumber] = userAnswerInput.value;
 
     currentNumber = number;
 
@@ -440,6 +447,9 @@ function changeQuestion(number) {
     // 질문과 정답 변경
     questionText.textContent = data.question;
     answerText.textContent = data.answer;
+
+    // 해당 문제에 저장된 입력 내용 복원
+    userAnswerInput.value = userAnswers[currentNumber] || "";
 
     // 번호 active 초기화
     numbers.forEach((item) => {
@@ -460,6 +470,7 @@ function changeQuestion(number) {
     hideBtn.classList.remove("active");
     showBtn.classList.add("active");
 }
+
 
 
 // ===================================
