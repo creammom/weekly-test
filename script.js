@@ -424,6 +424,19 @@ let currentNumber = 1;
 const userAnswers = {};
 const userAnswerInput = document.querySelector(".useranswer");
 
+// 답변 작성 여부에 따라 문제 번호 색상 변경
+function updateAnsweredNumbers() {
+    numbers.forEach((item) => {
+        const number = Number(item.textContent.trim());
+
+        if (userAnswers[number] && userAnswers[number].trim() !== "") {
+            item.classList.add("answered");
+        } else {
+            item.classList.remove("answered");
+        }
+    });
+}
+
 // ===================================
 // 3. 문제 변경 공통 함수
 // ===================================
@@ -439,6 +452,8 @@ function changeQuestion(number) {
     // 현재 문제의 입력 내용 저장
     userAnswers[currentNumber] = userAnswerInput.value;
 
+    updateAnsweredNumbers();
+
     currentNumber = number;
 
     // 해당 문제 데이터 가져오기
@@ -450,6 +465,8 @@ function changeQuestion(number) {
 
     // 해당 문제에 저장된 입력 내용 복원
     userAnswerInput.value = userAnswers[currentNumber] || "";
+
+    updateAnsweredNumbers();
 
     // 번호 active 초기화
     numbers.forEach((item) => {
