@@ -104,7 +104,7 @@ questionData[15] = {
 
 questionData[16] = {
     question: "17. 불완전판매 불이익은 무엇이 있나요?",
-    answer: "민사상 불이익 / 계약해지 / 수수료 환수 / 구상권 청구 / 징계"
+    answer: "계약해지 / 수수료 환수 / 민사상 손해배상 / 구상권 / 징계"
 };
 
 questionData[17] = {
