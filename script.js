@@ -264,7 +264,7 @@ questionData[47] = {
 
 questionData[48] = {
     question: "49. 실손의료비보험이 단독 판매가 가능해진 시점이 언제인가요?",
-    answer: "13년 04월"
+    answer: "13년 01월"
 };
 
 questionData[49] = {
