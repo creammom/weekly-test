@@ -219,7 +219,7 @@ questionData[38] = {
 
 questionData[39] = {
     question: "40. CI보험에서 정의하는 중대한 질병이 아닌 것은?\n가. 중대한 암 나. 중대한 뇌출혈 다. 중대한 급성심근경색 라. 말기신부전증",
-    answer: "라. 말기신부전증"
+    answer: "나. 중대한 뇌출혈"
 };
 
 questionData[40] = {
